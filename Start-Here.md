@@ -1,0 +1,26 @@
+# Start Here
+### 1. Watch Shiffman's p5.js video tutorials
+* [1.0 — What is p5.js?](https://vimeo.com/137979313)
+* [1.1 — Basics of drawing](https://vimeo.com/137979314)
+* [1.2 — Color](https://vimeo.com/137979312)
+* [2.1 — Variables](https://vimeo.com/138327548)
+* [2.2 — Variables, part 2](https://vimeo.com/138331676)
+* [2.3 — Objects](https://vimeo.com/138327558)
+* [2.4](https://vimeo.com/138331801), [2.5](https://vimeo.com/138327559) — Getting started with Functions
+
+### 2. Get inspired by political and/or open-source software projects
+* [p5.js](http://p5js.org/community/)
+* [Taeyoon Choi](http://taeyoonchoi.com/category/tools/)
+* [All tech is assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.r7ok6m65m)
+
+### PRO LEVEL: Fix a p5.js bug
+1.  [Set up a free Github account](https://github.com/)
+2.  [Review the list of issues (bugs)](https://github.com/processing/p5.js/issues)
+3.  [Get started with development](https://github.com/processing/p5.js/wiki/Development#getting-started)
+
+### Thanks
+to Dan Shiffman, Lauren McCarthy, Kyle McDonald, Taeyoon Choi, for introducing me to these tools and resources
+
+
+
+
