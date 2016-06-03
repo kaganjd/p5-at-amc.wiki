@@ -15,11 +15,12 @@
 
 ### PRO LEVEL: Fix a p5.js bug
 1.  [Set up a free Github account](https://github.com/)
-2.  [Review the list of issues (bugs)](https://github.com/processing/p5.js/issues)
-3.  [Get started with development](https://github.com/processing/p5.js/wiki/Development#getting-started)
+2.  [Watch Shiffman's GitHub tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
+3.  [Review the list of p5.js issues (bugs)](https://github.com/processing/p5.js/issues)
+4.  [Get started with development](https://github.com/processing/p5.js/wiki/Development#getting-started)
 
 ### Thanks
-to Dan Shiffman, Lauren McCarthy, Kyle McDonald, Taeyoon Choi, for introducing me to these tools and resources
+to Dan Shiffman, Lauren McCarthy, Kyle McDonald, Taeyoon Choi, for introducing me to most of these
 
 
 
