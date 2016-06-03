@@ -1,4 +1,4 @@
-This Wiki hosts introductory tools, demos, and resources for learning how to code.
+This Wiki hosts introductory tools, demos, and resources for learning how to code with p5.js.
 
 The agenda is for a workshop at the [Allied Media Conference](alliedmedia.org).
 
