@@ -1,9 +1,11 @@
-15 min- intro
+10 min- intro
 
-45 min- setup, coding, playing
+20 min- what's a var? what's a function? what's a loop?
 
-20 min- race through:
+40 min- setup, coding, playing. convert to gif or save as jpeg.
+
+15 min- race through:
 * political software projects
 * coding as a way of thinking
 
-10 min- thank you! be in touch!
+5 min- thank you! be in touch!
