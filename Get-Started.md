@@ -24,7 +24,7 @@ _cool software projects_
 
 _study communities_
 * [@algorithm_club](https://twitter.com/algorithm_club) on Twitter
-* [Immaterial Digital Labor](https://www.facebook.com/groups/immaterial.labor/)
+* [Immaterial Digital Labor](https://www.facebook.com/groups/immaterial.labor/) Facebook group
 
 _reading_
 * [All Tech Is Assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.r7ok6m65m)
