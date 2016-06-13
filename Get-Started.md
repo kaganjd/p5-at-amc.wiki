@@ -45,6 +45,6 @@ _paid intern$hip_
 ### Thanks
 to Lauren McCarthy for making p5.js,
 
-to Dan Shiffman, Kyle McDonald, Taeyoon Choi for introducing me to and/or making many of these, 
+to Dan Shiffman, Kyle McDonald, Taeyoon Choi for showing me and/or making many of these, 
 
 && to Atul Varma for the p5.js widget.
