@@ -10,6 +10,7 @@
 ### 2. Get inspired
 _tools for making_
 * [p5.js](http://p5js.org/community/)
+* [p5 Playground](http://yining1023.github.io/p5PlayGround/) by Yining Shi
 * [Mozilla Webmaker](https://learning.mozilla.org/tools)
 * [Github](https://github.com)
 * [Sublime Text Editor](http://www.sublimetext.com/)
@@ -42,4 +43,5 @@ _paid intern$hip_
 4.  [Get started with development](https://github.com/processing/p5.js/wiki/Development#getting-started)
 
 ### Thanks
-to Dan Shiffman, Lauren McCarthy, Kyle McDonald, Taeyoon Choi, for introducing me to and/or making many of these
+to Dan Shiffman, Lauren McCarthy, Kyle McDonald, Taeyoon Choi, for introducing me to and/or making many of these,
+to Atul Varma for the p5.js widget.
