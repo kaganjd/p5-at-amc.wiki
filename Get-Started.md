@@ -14,9 +14,9 @@ _projects_
 
 _articles_
 * [All Tech Is Assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.r7ok6m65m)
-* [Packet Sniffing in the Subway](https://medium.com/@kenjagan/packet-sniffing-in-the-subway-b84eb31d6178#.v6l98n1x0) a.k.a. shameless plug for my own piece of writing
+* [Packet Sniffing in the Subway](https://medium.com/@kenjagan/packet-sniffing-in-the-subway-b84eb31d6178#.v6l98n1x0) (a.k.a. shameless plug for my own piece of writing)
 
-### PRO LEVEL: Fix a p5.js bug
+### 3. PRO LEVEL: Fix a p5.js bug
 1.  [Set up a free Github account](https://github.com/)
 2.  [Watch Shiffman's GitHub tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
 3.  [Review the list of p5.js issues (bugs)](https://github.com/processing/p5.js/issues)
