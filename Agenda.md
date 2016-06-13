@@ -2,6 +2,7 @@
 
 15 min- race through:
 * political software projects
+* codes of conduct
 * coding as a way of thinking
 
 15 min- what's a var? what's a function? what's a loop?
