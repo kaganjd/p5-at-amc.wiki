@@ -1,11 +1,11 @@
-10 min- intro
-
-20 min- what's a var? what's a function? what's a loop?
-
-40 min- setup, coding, playing. convert to gif or save as jpeg.
+5 min- intro
 
 15 min- race through:
 * political software projects
 * coding as a way of thinking
+
+15 min- what's a var? what's a function? what's a loop?
+
+50 min- setup, coding, playing
 
 5 min- thank you! be in touch!
