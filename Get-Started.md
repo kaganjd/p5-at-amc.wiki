@@ -14,7 +14,7 @@ _tools for making_
 * [Github](https://github.com)
 * [Sublime Text Editor](http://www.sublimetext.com/)
 
-_political software projects_
+_cool software projects_
 * [Wage Theft App](http://www.nytimes.com/2016/03/02/nyregion/new-weapon-in-day-laborers-fight-against-wage-theft-a-smartphone-app.html?login=email&_r=0) by [Sol Aramendi](http://www.solaramendi.com/)
 * [Drawing Robot](http://taeyoonchoi.com/2016/04/drawing-robot/), Taeyoon Choi
 * [The Founder](http://thefounder.biz/), Francis Tseng
@@ -32,7 +32,7 @@ _reading_
 * [The Laborers Who Keep Dick Pics and Beheadings out of Your Facebook Feed](http://www.wired.com/2014/10/content-moderation/)
 * [Packet Sniffing in the Subway](https://medium.com/@kenjagan/packet-sniffing-in-the-subway-b84eb31d6178#.v6l98n1x0) (a.k.a. shameless plug for my own piece of writing)
 
-_$money$_
+_money$$$_
 * [Outreachy](https://www.gnome.org/outreachy/) paid internships for folks who are underrepresented in open-source software
 
 ### 3. (PRO LEVEL) Fix a p5.js bug
