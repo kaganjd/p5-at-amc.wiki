@@ -11,16 +11,16 @@
 _tools for making_
 * [p5.js](http://p5js.org/community/)
 * [Mozilla Webmaker](https://learning.mozilla.org/tools)
-* [Taeyoon Choi](http://taeyoonchoi.com/category/tools/)
 * [Github](https://github.com)
 * [Sublime Text Editor](http://www.sublimetext.com/)
 
 _political software projects_
 * [Wage Theft App](http://www.nytimes.com/2016/03/02/nyregion/new-weapon-in-day-laborers-fight-against-wage-theft-a-smartphone-app.html?login=email&_r=0) by [Sol Aramendi](http://www.solaramendi.com/)
-* [Francis Tseng, The Founder](http://thefounder.biz/)
-* [Nicky Case, Coming Out Simulator](https://ncase.itch.io/coming-out-simulator-2014)
-* [Josh Begley](http://joshbegley.com/)
-* [ProPublica](propublica.org), the best data journalism anywhere and many [resources](https://www.propublica.org/nerds) for learning how to do (the technical part of) it
+* [Drawing Robot](http://taeyoonchoi.com/2016/04/drawing-robot/), Taeyoon Choi
+* [The Founder](http://thefounder.biz/), Francis Tseng
+* [Coming Out Simulator](https://ncase.itch.io/coming-out-simulator-2014), Nicky Case
+* everything by [Josh Begley](http://joshbegley.com/)
+* [ProPublica](propublica.org), the best data journalism anywhere and many [resources](https://www.propublica.org/nerds) for learning how to do it
 
 _study communities_
 * [@algorithm_club](https://twitter.com/algorithm_club) on Twitter
@@ -28,6 +28,7 @@ _study communities_
 
 _reading_
 * [All Tech Is Assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.r7ok6m65m)
+* [Ingrid Burrington](http://www.theatlantic.com/author/ingrid-burrington/) for _The Atlantic_
 * [The Laborers Who Keep Dick Pics and Beheadings out of Your Facebook Feed](http://www.wired.com/2014/10/content-moderation/)
 * [Packet Sniffing in the Subway](https://medium.com/@kenjagan/packet-sniffing-in-the-subway-b84eb31d6178#.v6l98n1x0) (a.k.a. shameless plug for my own piece of writing)
 
