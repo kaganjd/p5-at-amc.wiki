@@ -32,7 +32,7 @@ _reading_
 * [The Laborers Who Keep Dick Pics and Beheadings out of Your Facebook Feed](http://www.wired.com/2014/10/content-moderation/)
 * [Packet Sniffing in the Subway](https://medium.com/@kenjagan/packet-sniffing-in-the-subway-b84eb31d6178#.v6l98n1x0) (a.k.a. shameless plug for my own piece of writing)
 
-_money$$$_
+_paid intern$hip_
 * [Outreachy](https://www.gnome.org/outreachy/) paid internships for folks who are underrepresented in open-source software
 
 ### 3. (PRO LEVEL) Fix a p5.js bug
