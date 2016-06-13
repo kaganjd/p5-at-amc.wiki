@@ -43,4 +43,8 @@ _paid intern$hip_
 4.  [Get started with development](https://github.com/processing/p5.js/wiki/Development#getting-started)
 
 ### Thanks
-to Lauren McCarthy for making p5.js && to Dan Shiffman, Kyle McDonald, Taeyoon Choi for introducing me to and/or making many of these && to Atul Varma for the p5.js widget.
+to Lauren McCarthy for making p5.js,
+
+to Dan Shiffman, Kyle McDonald, Taeyoon Choi for introducing me to and/or making many of these, 
+
+&& to Atul Varma for the p5.js widget.
