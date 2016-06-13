@@ -8,16 +8,24 @@
 * [2.4](https://vimeo.com/138331801), [2.5](https://vimeo.com/138327559) — Getting started with Functions
 
 ### 2. Get inspired
-_tools for making and learning_
+_tools for making_
 * [p5.js](http://p5js.org/community/)
-* [Taeyoon Choi](http://taeyoonchoi.com/category/tools/)
 * [Mozilla Webmaker](https://learning.mozilla.org/tools)
+* [Taeyoon Choi](http://taeyoonchoi.com/category/tools/)
+* [Github](https://github.com)
+* [Sublime Text Editor](http://www.sublimetext.com/)
 
-_articles_
+_study communities_
+* [@algorithm_club](https://twitter.com/algorithm_club) on Twitter
+* [Immaterial Digital Labor](https://www.facebook.com/groups/immaterial.labor/)
+
+_reading_
 * [All Tech Is Assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.r7ok6m65m)
+* [The Laborers Who Keep Dick Pics and Beheadings out of Your Facebook Feed](http://www.wired.com/2014/10/content-moderation/)
+* [How an internet mapping glitch turned a random Kansas farm into a digital hell](http://fusion.net/story/287592/internet-mapping-glitch-kansas-farm/)
 * [Packet Sniffing in the Subway](https://medium.com/@kenjagan/packet-sniffing-in-the-subway-b84eb31d6178#.v6l98n1x0) (a.k.a. shameless plug for my own piece of writing)
 
-_moneys_
+_$money$_
 * [Outreachy](https://www.gnome.org/outreachy/) paid internships for folks who are underrepresented in open-source software
 
 ### 3. (PRO LEVEL) Fix a p5.js bug
