@@ -42,4 +42,4 @@ _paid intern$hip_
 4.  [Get started with development](https://github.com/processing/p5.js/wiki/Development#getting-started)
 
 ### Thanks
-to Dan Shiffman, Lauren McCarthy, Kyle McDonald, Taeyoon Choi, for introducing me to and/or making most of these
+to Dan Shiffman, Lauren McCarthy, Kyle McDonald, Taeyoon Choi, for introducing me to and/or making many of these
