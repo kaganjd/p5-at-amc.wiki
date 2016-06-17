@@ -1,4 +1,4 @@
-### 1. Watch Shiffman's p5.js video tutorials
+### 1. Watch Dan Shiffman's p5.js video tutorials
 * [1.0 — What is p5.js?](https://vimeo.com/137979313)
 * [1.1 — Basics of drawing](https://vimeo.com/137979314)
 * [1.2 — Color](https://vimeo.com/137979312)
