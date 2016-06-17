@@ -27,7 +27,7 @@ _study communities_
 * [@algorithm_club](https://twitter.com/algorithm_club) on Twitter
 * [Immaterial Digital Labor](https://www.facebook.com/groups/immaterial.labor/) Facebook group
 
-_reading_
+_readings about tech context and politics_
 * [All Tech Is Assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.r7ok6m65m)
 * [Ingrid Burrington](http://www.theatlantic.com/author/ingrid-burrington/) for _The Atlantic_
 * [The Laborers Who Keep Dick Pics and Beheadings out of Your Facebook Feed](http://www.wired.com/2014/10/content-moderation/)
