@@ -12,8 +12,8 @@ _tools for making_
 * [p5.js](http://p5js.org/community/)
 * [p5 Playground](http://yining1023.github.io/p5PlayGround/) by Yining Shi
 * [Mozilla Webmaker](https://learning.mozilla.org/tools)
-* [Github](https://github.com)
-* [Sublime Text Editor](http://www.sublimetext.com/)
+* [Github](https://github.com) — a platform for hosting your source code & contributing to other open source projects
+* [Sublime Text Editor](http://www.sublimetext.com/) — the thing you use to write HTML, CSS, and Javascript files
 
 _cool software projects_
 * [Wage Theft App](http://www.nytimes.com/2016/03/02/nyregion/new-weapon-in-day-laborers-fight-against-wage-theft-a-smartphone-app.html?login=email&_r=0) by [Sol Aramendi](http://www.solaramendi.com/)
@@ -45,6 +45,6 @@ _paid intern$hip_
 ### Thanks
 to Lauren McCarthy for making p5.js,
 
-to Atul Varma for the p5.js widget, 
+to Andrea Marcos for feedback on this workshop,
 
-&& to Dan Shiffman, Kyle McDonald, Taeyoon Choi for showing me and/or making many of these resources.
+&& to Atul Varma for the p5.js widget.
